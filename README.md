@@ -1,22 +1,25 @@
 # Interactive Calculator & Unit Converter
 
-## About Project
-A beginner-friendly Python project that performs
-basic mathematical calculations and unit conversions.
+A responsive web-based calculator and unit converter.
 
 ## Features
-- Addition
-- Subtraction
-- Multiplication
-- Division
+- Addition, Subtraction, Multiplication, Division
 - KM to Miles Conversion
 - Celsius to Fahrenheit Conversion
-- Input Validation
-- Continuous Menu using While Loop
+- Clear and Delete Buttons
+- Responsive User Interface
 
-## Technology Used
-- Python 3
-- VS Code
+## Technologies Used
+- Python
+- HTML
+- CSS
+- JavaScript
 
-## Developed By
+## Developer
 Vikash Singh Khangar
+
+## Project Files
+- main.py
+- index.html
+- style.css
+- script.js
