@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Interactive Calculator</h1>
+        <p>Calculator & Unit Converter</p>
+
+        <div class="calculator">
+            <input type="text" id="display" value="0" readonly>
+
+            <div class="buttons">
+                <button onclick="clearDisplay()">AC</button>
+                <button onclick="deleteLast()">DEL</button>
+                <button onclick="appendValue('/')">÷</button>
+                <button onclick="appendValue('*')">×</button>
+
+                <button onclick="appendValue('7')">7</button>
+                <button onclick="appendValue('8')">8</button>
+                <button onclick="appendValue('9')">9</button>
+                <button onclick="appendValue('-')">−</button>
+
+                <button onclick="appendValue('4')">4</button>
+                <button onclick="appendValue('5')">5</button>
+                <button onclick="appendValue('6')">6</button>
+                <button onclick="appendValue('+')">+</button>
+
+                <button onclick="appendValue('1')">1</button>
+                <button onclick="appendValue('2')">2</button>
+                <button onclick="appendValue('3')">3</button>
+                <button onclick="calculate()">=</button>
+
+                <button onclick="appendValue('0')">0</button>
+                <button onclick="appendValue('.')">.</button>
+            </div>
+        </div>
+
+        <div class="converter">
+            <h2>Unit Converter</h2>
+
+            <h3>KM to Miles</h3>
+            <input type="number" id="km" placeholder="Enter KM">
+            <button onclick="convertKM()">Convert</button>
+            <p id="kmResult">Result will appear here</p>
+
+            <h3>Celsius to Fahrenheit</h3>
+            <input type="number" id="celsius" placeholder="Enter Celsius">
+            <button onclick="convertTemp()">Convert</button>
+            <p id="tempResult">Result will appear here</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
